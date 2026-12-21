@@ -1,11 +1,11 @@
 # SenseFire 🌲🔥
 
-<img width="1440" height="900" alt="Interface do projeto SenseFire" src="https://alicesilva2012.github.io/portfolio/img/projeto2.png" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/5ef15558-66fd-406f-8abe-54ac4cbf7991" />
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Acessar_Projeto-E65100?style=for-the-badge&logo=netlify&logoColor=white)](https://sensefire.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Acessar_Projeto-E65100?style=for-the-badge&logo=netlify&logoColor=white)](https://alicesilva2012.github.io/projetoSTEAM/)
 
 > Um sistema conceitual de monitoramento ambiental focado na prevenção e identificação rápida de incêndios florestais por meio de sensores inteligentes.
 
@@ -74,23 +74,23 @@ flowchart LR
 ### 1. Apresentação & Proposta do Sistema
 A dobra inicial apresenta o objetivo do **SenseFire**, destacando o uso de sensores inteligentes na prevenção e detecção rápida de incêndios florestais.
 
-<!-- Cole aqui o link da imagem da seção inicial -->
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/7b029362-179d-4243-8555-5e363496c4db" />
 
 ### 2. Painel de Monitoramento por Setor
 Exibe o status ambiental de cada área monitorada (*Normal* ou *Em Alerta*) junto com a temperatura registrada, destacando anomalias imediatamente.
 
-<!-- Cole aqui o link da imagem do painel/tabela de monitoramento -->
+<img width="1440" height="771" alt="image" src="https://github.com/user-attachments/assets/41869b0f-a886-4d84-8e25-bc024482f957" />
 
 ### 3. Sistema de Alerta & Navegação Responsiva
 Interface adaptada para celular com menu mobile via *toggle*, permitindo que moradores e autoridades consultem informações sobre as regiões com facilidade.
 
-<!-- Cole aqui o link da imagem da versão mobile ou seção de alertas -->
+<img width="720" height="1248" alt="image" src="https://github.com/user-attachments/assets/2d24a124-65ff-43e4-a822-42c69f6a5c0c" />
 
 ---
 
 ## 🌎 Teste meu projeto no seu navegador!
 
-- **SenseFire:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://sensefire.netlify.app)
+- **SenseFire:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/projetoSTEAM/)
 
 ---
 
@@ -127,15 +127,12 @@ A motivação principal para o desenvolvimento deste projeto surgiu do acompanha
 
 ## 📁 Estrutura de Arquivos
 
-```mermaid
-graph TD
-    A[projetoSTEAM] --> B[index.html]
-    A --> C[style.css]
-    A --> D[script.js]
-
-    style B fill:#e34f26,stroke:#fff,stroke-width:2px,color:#fff
-    style C fill:#1572b6,stroke:#fff,stroke-width:2px,color:#fff
-    style D fill:#f7df1e,stroke:#333,stroke-width:2px,color:#000
+```text
+projetoSTEAM/
+├── index.html   # Estrutura semântica, tabela de status e seções informativas
+├── style.css    # Estilização responsiva e componentes de alerta
+├── script.js    # Interatividade da página e menu mobile (toggle)
+└── README.md
 ```
 
 ---
