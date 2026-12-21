@@ -46,6 +46,48 @@ Este projeto front-end foi desenvolvido utilizando:
 
 ---
 
+## 🏗️ Arquitetura
+
+Por ser uma aplicação front-end estática hospedada na **Netlify**, toda a interface e interatividade operam diretamente no navegador em três arquivos principais:
+
+- **Estrutura (`index.html`):** organiza o conteúdo semântico da proposta, as seções explicativas, o painel de monitoramento com tabela de status por setor e os blocos de alerta.
+- **Estilo (`style.css`):** controla o layout responsivo, a identidade visual voltada à temática ambiental/alerta e a estilização dos componentes de status (*Normal* / *Em Alerta*).
+- **Interatividade (`script.js`):** gerencia a navegação responsiva da página, incluindo a abertura e fechamento do menu mobile via *toggle*.
+
+---
+
+## 🧠 Fluxo da Arquitetura
+
+```mermaid
+flowchart LR
+    A[🌲 Sensores Conceituais] -->|Temp, Umidade e Fumaça| B[📊 Painel de Monitoramento]
+    B -->|Análise de Risco| C{Status do Setor}
+    C -->|Normal| D[🟢 Sem Ocorrência]
+    C -->|Anomalia| E[🔴 Em Alerta]
+    D & E --> F[📱 Interface Web / SenseFire]
+```
+
+---
+
+## 📸 Demonstração das Funcionalidades
+
+### 1. Apresentação & Proposta do Sistema
+A dobra inicial apresenta o objetivo do **SenseFire**, destacando o uso de sensores inteligentes na prevenção e detecção rápida de incêndios florestais.
+
+<!-- Cole aqui o link da imagem da seção inicial -->
+
+### 2. Painel de Monitoramento por Setor
+Exibe o status ambiental de cada área monitorada (*Normal* ou *Em Alerta*) junto com a temperatura registrada, destacando anomalias imediatamente.
+
+<!-- Cole aqui o link da imagem do painel/tabela de monitoramento -->
+
+### 3. Sistema de Alerta & Navegação Responsiva
+Interface adaptada para celular com menu mobile via *toggle*, permitindo que moradores e autoridades consultem informações sobre as regiões com facilidade.
+
+<!-- Cole aqui o link da imagem da versão mobile ou seção de alertas -->
+
+---
+
 ## 🌎 Teste meu projeto no seu navegador!
 
 - **SenseFire:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://sensefire.netlify.app)
