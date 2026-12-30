@@ -17,6 +17,15 @@ O **SenseFire** é um sistema conceitual de sensores focado na prevenção e ide
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **SenseFire:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/projetoSTEAM/)
+
+> [!TIP]
+> Quer rodar na sua máquina? Veja o passo a passo na seção [Como Executar o Projeto Localmente](#-como-executar-o-projeto-localmente) abaixo.
+
+---
+
 ## ⚙️ Funcionalidades
 
 - **Monitoramento Contínuo:** Captura de dados ambientais em tempo real através de sensores distribuídos.
@@ -85,12 +94,6 @@ Exibe o status ambiental de cada área monitorada (*Normal* ou *Em Alerta*) junt
 Interface adaptada para celular com menu mobile via *toggle*, permitindo que moradores e autoridades consultem informações sobre as regiões com facilidade.
 
 <img width="720" height="1248" alt="image" src="https://github.com/user-attachments/assets/2d24a124-65ff-43e4-a822-42c69f6a5c0c" />
-
----
-
-## 🌎 Teste meu projeto no seu navegador!
-
-- **SenseFire:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/projetoSTEAM/)
 
 ---
 
